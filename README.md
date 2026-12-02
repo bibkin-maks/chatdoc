@@ -7,7 +7,7 @@
 **An AI workspace for your documents, notes and days.**
 Ask questions about a PDF, keep notebooks, plan your week, and talk to a voice assistant — in one calm app.
 
-[![CI](https://github.com/bibkin-maks/AI-productivity-app/actions/workflows/ci.yml/badge.svg)](https://github.com/bibkin-maks/AI-productivity-app/actions/workflows/ci.yml)
+[![CI](https://github.com/bibkin-maks/chatdoc/actions/workflows/ci.yml/badge.svg)](https://github.com/bibkin-maks/chatdoc/actions/workflows/ci.yml)
 ![React 19](https://img.shields.io/badge/React-19-149eca)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.11-009688)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47a248)
@@ -113,8 +113,8 @@ sequenceDiagram
 You need Docker, a MongoDB connection string, an OpenAI API key and a Google OAuth client ID.
 
 ```bash
-git clone https://github.com/bibkin-maks/AI-productivity-app.git
-cd AI-productivity-app
+git clone https://github.com/bibkin-maks/chatdoc.git
+cd chatdoc
 cp backend/.env.example backend/.env    # fill in the keys
 docker compose up --build
 ```

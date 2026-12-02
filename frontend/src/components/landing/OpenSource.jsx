@@ -1,6 +1,6 @@
 import Reveal from '../home/Reveal';
 
-export const REPO_URL = "https://github.com/bibkin-maks/AI-productivity-app";
+export const REPO_URL = "https://github.com/bibkin-maks/chatdoc";
 
 const ways = [
     {
